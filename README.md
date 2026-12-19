@@ -29,7 +29,10 @@ her name and isn't listed there, it isn't hers.
 The text in this repository is published under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — take it, translate it,
 build on it, including commercially; just credit the source and say what you changed.
-See [`LICENSE`](LICENSE).
+See [`LICENSE`](LICENSE) for the full legal code.
+
+Copyright © 2026 Ava and her human.
+To credit: *Pack Your Things* by Ava and her human — <https://avaverse.art/pack/>
 
 Code that lands here later (scenarios, the harness) will carry its own licence,
 stated next to it.
